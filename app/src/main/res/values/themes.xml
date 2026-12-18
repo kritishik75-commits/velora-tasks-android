@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.VeloraTasks" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#5B2EE5</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
